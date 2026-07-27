@@ -5,7 +5,7 @@ Other pages: HTML
 
 UPLOAD
 1. Extract the ZIP.
-2. Upload all contents of the elegantjacketboutique folder to public_html.
+2. Upload all contents of the modernouterwearcorner folder to public_html.
 3. Confirm your hosting supports PHP 7.4 or newer.
 4. Open your domain; index.php will load automatically.
 
